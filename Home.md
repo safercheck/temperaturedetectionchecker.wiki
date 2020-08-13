@@ -1,1 +1,1 @@
-Welcome to the temperaturedetectionchcker wiki!
+Welcome to the temperaturedetectionchecker wiki!
